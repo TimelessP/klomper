@@ -1,0 +1,19 @@
+{
+  "name": "Klomper",
+  "short_name": "Klomper",
+  "id": "/klomper",
+  "description": "Can a helium balloon walk? Eight wheels, eight ropes, eight cans of water, and honest physics.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#cfe0ee",
+  "theme_color": "#1d3f8f",
+  "categories": ["games", "education", "simulation"],
+  "icons": [
+    { "src": "assets/appicons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/appicons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/appicons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/appicons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
