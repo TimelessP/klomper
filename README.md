@@ -43,6 +43,9 @@ npm run measure    # prints the tables of docs/PHYSICS.md again
   another site. Opened straight from the sources, the page can't find its drawing library: use `npm run serve`.
 - Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/build-and-deploy.yml`).
 
+Changing it with an AI agent? [AGENTS.md](AGENTS.md) has the agreements, and `skills/` the know-how with its tools: physics,
+page, browser tests and release. They are just as useful to people.
+
 [IdleGames](https://github.com/TimelessP/idlegames) and [Soccer](https://github.com/TimelessP/soccer) are on the same
 origin (`timelessp.github.io`), so localStorage and Cache Storage are shared. The service worker only touches caches named
 `Klomper-*`, and the page keeps its keys under `klomper/` and `klomper-`.
